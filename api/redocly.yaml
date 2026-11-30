@@ -1,0 +1,6 @@
+# Lint config for api/openapi.yaml. Run: npx @redocly/cli lint api/openapi.yaml
+extends:
+  - recommended
+rules:
+  # Public list endpoints and parameterless operations have no meaningful 4xx response.
+  operation-4xx-response: off

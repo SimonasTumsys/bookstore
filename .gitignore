@@ -1,0 +1,21 @@
+# Build output
+target/
+node_modules/
+dist/
+coverage/
+
+# Secrets and local config
+.env
+.env.*
+*.pem
+*.key
+application-local.properties
+
+# IDE and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Bob scratch space
+.bob/tmp/
