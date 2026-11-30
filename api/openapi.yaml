@@ -291,7 +291,7 @@ paths:
       parameters:
         - name: q
           in: query
-          description: Free text search on title, author and description
+          description: Free text search on title, short description and author name
           schema:
             type: string
             maxLength: 100
